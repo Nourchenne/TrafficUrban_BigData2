@@ -19,3 +19,7 @@ outputs/*
 !models/.gitkeep
 !checkpoints/.gitkeep
 !outputs/.gitkeep
+
+# Archives téléchargées
+data/raw/*.zip
+data/raw/*.gz

@@ -1,0 +1,5 @@
+modele,RMSE,MAE,R2
+GBT,509.007,290.906,0.933
+RandomForest,613.046,413.716,0.903
+LinearRegression,1760.153,1541.028,0.2
+Baseline (moyenne train),1967.606,1722.491,-0.0

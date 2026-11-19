@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Données et sorties générées
+data/raw/*.csv
+data/processed/*
+data/stream_input/*
+data/output/*
+models/*
+checkpoints/*
+outputs/*
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/stream_input/.gitkeep
+!data/output/.gitkeep
+!models/.gitkeep
+!checkpoints/.gitkeep
+!outputs/.gitkeep

@@ -1,0 +1,4 @@
+modele,accuracy,f1_pondere
+RandomForest,0.8588,0.8589
+LogisticRegression,0.6507,0.6473
+Baseline (classe majoritaire),0.3379,0.1707

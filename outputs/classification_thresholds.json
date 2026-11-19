@@ -1,0 +1,5 @@
+{
+  "seuil_1": 2157.0,
+  "seuil_2": 4547.0,
+  "source": "percentile_approx 33/66 sur train"
+}

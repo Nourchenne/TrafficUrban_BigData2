@@ -26,3 +26,6 @@ outputs/*
 # Archives téléchargées
 data/raw/*.zip
 data/raw/*.gz
+
+data/stream/
+checkpoints/

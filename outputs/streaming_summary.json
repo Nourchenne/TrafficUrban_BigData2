@@ -1,0 +1,14 @@
+{
+  "periode_rejouee": "2017-11-02 -> 2017-11-15",
+  "fichiers": 14,
+  "observations": 416,
+  "fenetres": 113,
+  "duree_fenetre": "3 hours",
+  "watermark": "6 hours",
+  "mae_flux": 323.4,
+  "rmse_flux": 435.9,
+  "accuracy_congestion_flux": 0.894,
+  "alertes_levees": 40,
+  "alertes_attendues": 43,
+  "alertes_correctes": 38
+}

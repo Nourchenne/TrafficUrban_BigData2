@@ -161,7 +161,7 @@ Les alertes se déclenchent sur les créneaux de journée en semaine et jamais l
 - après un arrêt, les requêtes reprennent grâce au checkpoint sans relire les fichiers déjà traités ;
 - les observations arrivées après le watermark reçoivent une prédiction mais ne modifient plus les fenêtres déjà closes.
 
-La fenêtre de 15 minutes prévue initialement a été remplacée par une fenêtre de 3 heures. Le dataset étant horaire, une fenêtre de 15 minutes ne contiendrait qu'une observation et la règle « majorité classée élevée » n'aurait pas de sens.
+Nous avons choisi des fenêtres fixes de 3 heures, adaptées à la granularité horaire des données. Ce choix permet de regrouper plusieurs observations, de distinguer les périodes de pointe et de déclencher des alertes lorsque plus de 50 % des observations sont classées en congestion élevée.
 
 ## Limites
 

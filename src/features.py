@@ -177,14 +177,13 @@ def load_pipeline(spark, path: Path, use_jvm_loader: bool = False) -> PipelineMo
     """Recharge un PipelineModel sauvegardé.
 
     Sous Windows, PipelineModel.load peut faire planter les Python workers ;
-    le chargement direct par la JVM contourne le problème (voir passation).
+    le chargement direct par la JVM contourne le problème.
     """
     if not (Path(path) / "metadata").exists():
         raise FileNotFoundError(
             f"Modèle introuvable : {path}\n"
             "Le dossier models/ n'est pas versionné sur GitHub. Exécuter le notebook "
-            "03_regression puis 04_classification pour le recréer, ou copier le "
-            "dossier models/ du membre B à la racine du projet."
+            "03_regression puis 04_classification pour le recréer."
         )
     path = str(path)
     if not use_jvm_loader:

@@ -3,7 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 
-# DonnÃ©es et sorties gÃ©nÃ©rÃ©es
+# Données et sorties générées
 data/raw/*.csv
 data/processed/*
 models/*
